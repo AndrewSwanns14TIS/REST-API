@@ -1,0 +1,32 @@
+{
+  "name": "library-api",
+  "version": "1.0.0",
+  "description": "REST API для системы управления библиотекой: учёт книг, авторов, жанров и экземпляров",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "tsx watch src/app.js",
+    "start": "tsx src/app.js",
+    "db:generate": "prisma generate",
+    "db:deploy": "prisma migrate deploy",
+    "db:reset": "prisma migrate reset --force",
+    "db:seed": "prisma db seed",
+    "db:studio": "prisma studio",
+    "setup": "prisma migrate deploy && prisma generate && prisma db seed"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.0",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "prisma": "^7.10.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
